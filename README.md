@@ -155,7 +155,7 @@ python scripts/04_stratified_metrics.py \
 
 输出会在 `outputs/metrics/` 下生成多张指标汇总表（overall / by seq_len_bucket / by dt_bucket / by dynamic）。
 
-如果你的预测文件组织方式不同，可通过 `--pred_pattern` 自定义模板，例如：
+如果预测文件组织方式不同，可通过 `--pred_pattern` 自定义模板，例如：
 
 ```bash
 python scripts/04_stratified_metrics.py \
